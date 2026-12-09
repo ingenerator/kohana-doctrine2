@@ -41,7 +41,7 @@
     "doctrine/persistence": "^3.4.5",
     "ingenerator/kohana-core": "^4.12",
     "ingenerator/kohana-dependencies": "^1.6",
-    "symfony/cache": "^7.3"
+    "symfony/cache": "^7.3 || ^8.1"
   },
   "require-dev": {
     "ext-mbstring": "*",
