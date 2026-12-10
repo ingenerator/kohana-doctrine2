@@ -1,5 +1,9 @@
 ### Unreleased
 
+## v3.2.1 (2026-12-10)
+
+* Support symfony/cache 8.1
+
 ## v3.2.0 (2026-11-05)
 
 * Drop support for PHP 8.2 and PHP 8.3
